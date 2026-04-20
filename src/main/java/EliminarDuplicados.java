@@ -24,14 +24,12 @@ public class EliminarDuplicados {
                 }
             }
 
-            // Si no existe, lo agregamos
             if (!existe) {
                 unico[contador] = i;
                 contador++;
             }
         }
-
-        // Mostrar resultado
+        
         String resultado = "Elementos únicos:\n";
         for (int i = 0; i < contador; i++) {
             resultado += unico[i] + " ";
